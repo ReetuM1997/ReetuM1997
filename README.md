@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Reetu M Tambre</h1>
-<h3 align="center">Python Full stack Engineer | React • TypeScript • Python</h3>
+<h3 align="center"> Python Full Stack Developer | Python | Django | FastAPI | React.js | TypeScript | Docker | GCP | Next JS | PostgreSQL | Kafka | 3+ Years</h3>
 
 ---
 
