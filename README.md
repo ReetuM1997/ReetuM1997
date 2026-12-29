@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Reetu M Tambre</h1>
-<h3 align="center"> Python Full Stack Developer | Python | Django | FastAPI | React.js | TypeScript | Docker | GCP | Next JS | PostgreSQL | Kafka | 3+ Years</h3>
+<h3 align="center"> Python Full Stack Developer | Python | Django | FastAPI | React.js | TypeScript | Docker | GCP | Next JS | PostgreSQL | Kafka </h3>
 
 ---
 
 ### 🚀 About Me
 
-💻 Software Engineer with **2.5+ years of experience** building scalable and production-ready web applications.
+💻 Software Engineer with **3+ years of experience** building scalable and production-ready web applications.
 ⚡ Skilled in **React.js, TypeScript, Python**, and modern cloud technologies.
 📊 Experienced in **event-driven architecture, performance optimization**, and fintech/enterprise systems.
 🎯 Passionate about building **high-impact, scalable products**.
