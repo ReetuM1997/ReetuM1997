@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Reetu M Tambre</h1>
-<h3 align="center">Software Engineer | React • TypeScript • Python</h3>
+<h3 align="center">Python Full stack Engineer | React • TypeScript • Python</h3>
 
 ---
 
